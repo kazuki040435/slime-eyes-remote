@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#e7f7ff">
-<title>キョロキョロスラリン | BLEリモコン Ver14.13 体温説明文削除</title>
+<title>キョロキョロスラリン | BLEリモコン Ver14.14 体温説明文削除</title>
 <style>
 :root{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;color:#174566;background:#e7f7ff;font-synthesis:none}*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:radial-gradient(circle at 10% 5%,#fff 0,transparent 38%),linear-gradient(155deg,#e8faff,#d5efff 65%,#f5f1ff);padding:env(safe-area-inset-top) 14px calc(24px + env(safe-area-inset-bottom))}.wrap{max-width:520px;margin:auto}header{text-align:center;padding:24px 0 13px}h1{font-size:clamp(23px,6vw,31px);letter-spacing:.02em;margin:6px 0;color:#1266a1}header p{margin:0;color:#668ca6;font-size:13px}.panel{background:rgba(255,255,255,.89);border:1px solid #fff;border-radius:25px;padding:19px;margin:14px 0;box-shadow:0 10px 32px #387ca91b}.hero{display:flex;align-items:center;justify-content:center;gap:17px;padding:5px 0 18px}.slime{width:110px;height:98px;flex-shrink:0}.hero-copy{font-weight:800;color:#2784b7;line-height:1.7}.hero-copy small{display:block;font-weight:500;color:#779db5}.status{display:flex;align-items:center;gap:8px;border-radius:12px;padding:12px 13px;background:#f0f5f9;font-size:13px;font-weight:700}.dot{width:10px;height:10px;border-radius:50%;background:#9aafbc;flex-shrink:0}.status.connected{background:#e5f9ed;color:#147c4d}.status.connected .dot{background:#20b874}.status.busy{background:#fff5d9;color:#92600c}.status.busy .dot{background:#f5b536}.status.error{background:#ffebed;color:#a42f44}.status.error .dot{background:#ed5771}.buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:13px}button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;border:0;border-radius:15px;min-height:51px;font-weight:800;transition:transform .12s,opacity .12s}button:active:not(:disabled){transform:scale(.965)}button:disabled{opacity:.42;cursor:not-allowed}.primary{background:linear-gradient(135deg,#16a1e9,#147bc8);color:white;box-shadow:0 5px 14px #1689d536}.secondary{background:#eaf3f8;color:#517f9c}.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:11px}.mode{padding:15px 8px;min-height:100px;color:white;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;font-size:16px}.mode span{font-size:25px}.mode small{font-size:11px;font-weight:600;opacity:.8}.gaze{background:linear-gradient(145deg,#13a3e6,#1677ca)}.random{background:linear-gradient(145deg,#a28aef,#7557ce)}.mode.active{outline:3px solid #f7c75a;outline-offset:2px}.section-title{font-size:17px;font-weight:900;margin:0 0 14px}.pattern-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.pattern{min-height:54px;background:#e9f6fd;color:#2478a9;border:1px solid #cce9f7;border-radius:13px;font-size:17px;font-variant-numeric:tabular-nums}.pattern.active{background:#188fdb;color:white;border-color:#188fdb;box-shadow:0 4px 12px #188fdb40}.hint{color:#7695a9;font-size:12px;line-height:1.7;margin:13px 0 0}.log{margin-top:10px;min-height:44px;padding:12px;border-radius:12px;background:#f2f8fc;font-size:12px;line-height:1.6;color:#527d98;overflow-wrap:anywhere}.footer{text-align:center;color:#7495ab;font-size:11px;line-height:1.7;margin:18px 0}.warning{color:#9c651f;background:#fff6e4;padding:12px;border-radius:12px;font-size:12px;line-height:1.7;margin-top:12px}[hidden]{display:none!important}
 .favorites-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px}.fav-empty{color:#7895a9;font-size:13px;line-height:1.6}.pattern img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:10px;margin-bottom:4px}.pattern{padding:6px 4px;font-size:14px}.pattern-cell{position:relative;min-width:0}.pattern-cell .pattern{width:100%}.star{position:absolute;right:-4px;top:-8px;min-height:29px;min-width:29px;padding:0;border:1px solid #c7ddeb;border-radius:50%;background:#fff;color:#9ab2c1;font-size:18px;box-shadow:0 2px 6px #36799a22;z-index:1}.star.saved{color:#efad1d;background:#fff9e5;border-color:#f1d88a}.fav-pattern img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:9px;margin-bottom:3px}.fav-pattern{padding:5px 3px;font-size:14px;min-height:52px;background:#fff7e0;border:1px solid #f5dfa2;border-radius:13px;color:#986415;font-size:17px}.fav-pattern.active{background:#f5b93f;color:#fff}.switchline{display:flex;gap:9px;align-items:center;margin-top:12px;font-size:13px;color:#507b95}.switchline input{width:18px;height:18px;accent-color:#178bd0}.slime{overflow:visible;animation:bob 3.4s ease-in-out infinite;transform-origin:center 90%}.pupil-group{animation:look 5.6s ease-in-out infinite}.slime-blink{transform-box:fill-box;transform-origin:center;animation:blink 6.7s infinite}@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-6px) rotate(2deg)}}@keyframes look{0%,15%,100%{transform:translateX(0)}25%,38%{transform:translateX(-8px)}52%,67%{transform:translateX(7px)}80%{transform:translateX(0)}}@keyframes blink{0%,92%,96%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}@media(prefers-reduced-motion:reduce){.slime,.pupil-group,.slime-blink{animation:none!important}}
@@ -58,11 +58,20 @@
 .light-input-row{display:grid;grid-template-columns:100px minmax(0,1fr);gap:8px}
 .light-input-row input{min-width:0;width:100%;border-radius:12px;border:1px solid #c8e5f5;padding:12px;font:inherit;color:#17557b;background:white}
 .light-input-row button{min-height:44px;padding:6px;font-size:12px}
+/* Ver14.14: iPhone-compatible long-press pointer reordering */
+.pattern-order-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 12px}
+.pattern-order-toolbar button{min-height:39px;padding:7px 11px;font-size:12px;border-radius:10px}
+.pattern-order-message{font-size:12px;line-height:1.5;color:#4d7f9d;margin:4px 0 10px}
+.pattern-grid.order-editing .pattern-cell{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}
+.pattern-grid.order-editing .pattern{outline:1px dashed #55a9da;pointer-events:none}
+.pattern-grid.order-editing .star{pointer-events:none;opacity:.3}
+.pattern-cell.order-dragging{opacity:.52;outline:3px solid #168fdb;border-radius:12px;cursor:grabbing}
+.pattern-grid.order-editing img{-webkit-user-drag:none;pointer-events:none}
 </style>
 </head>
 <body>
 <main class="wrap">
-<header><h1>キョロキョロスラリン</h1><p>iPhone BLE リモコン · 29パターン＋時計・アラーム・タイマー・温度 Ver14.13</p></header>
+<header><h1>キョロキョロスラリン</h1><p>iPhone BLE リモコン · 29パターン＋時計・アラーム・タイマー・温度 Ver14.14</p></header>
 <section class="panel">
 <div class="hero">
 <svg class="slime" viewBox="0 0 120 110" role="img" aria-label="青いスライムのイラスト"><defs><linearGradient id="s" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8ce6ff"/><stop offset="1" stop-color="#168fd8"/></linearGradient></defs><path d="M61 5C50 25 41 32 27 45 13 58 7 69 12 83c7 20 29 23 49 23s42-4 49-23c5-14-2-27-17-40C80 32 70 23 61 5Z" fill="url(#s)" stroke="#178cc9" stroke-width="3"/><g class="slime-blink"><ellipse cx="43" cy="64" rx="12" ry="16" fill="white"/><ellipse cx="79" cy="64" rx="12" ry="16" fill="white"/><g class="pupil-group"><ellipse cx="46" cy="66" rx="6" ry="10" fill="#193d65"/><ellipse cx="82" cy="66" rx="6" ry="10" fill="#193d65"/></g></g><path d="M48 87q13 12 26 0" fill="none" stroke="#17476a" stroke-width="4" stroke-linecap="round"/><ellipse cx="32" cy="82" rx="8" ry="4" fill="#ffb5d0" opacity=".6"/><ellipse cx="91" cy="82" rx="8" ry="4" fill="#ffb5d0" opacity=".6"/></svg>
@@ -81,7 +90,7 @@
 
 <section class="panel"><h2 class="section-title">✨ おまかせモード</h2><div class="mode-grid"><button class="mode gaze" id="gaze" data-command="GAZE" disabled><span>👀</span>キョロキョロ<small>GAZE</small></button><button class="mode random" id="random" data-command="RANDOM" disabled><span>🎲</span>ランダム<small>RANDOM</small></button></div></section>
 <section class="panel"><h2 class="section-title">⭐ お気に入り</h2><div class="favorites-grid" id="favorites"></div><p class="fav-empty" id="favEmpty">下のパターンの☆を押すと、ここに登録されるよ。</p><p class="hint">お気に入りはこのブラウザ内に保存されるピキー。</p></section>
-<section class="panel"><h2 class="section-title">🎨 目のパターンを画像で選ぶ（00〜28）</h2><div class="pattern-grid" id="patterns"></div><p class="hint">実機の画像サムネイルを表示しているよ。全部で29種類。Pattern26 は白背景の丸い寝顔サムネイルだよ。選ぶとそのパターンを固定表示するよ。☆を押すとお気に入りに登録できる！</p></section>
+<section class="panel"><h2 class="section-title">🎨 目のパターンを画像で選ぶ（00〜28）</h2><div class="pattern-order-toolbar"><button type="button" id="orderEdit" class="secondary">↕ 並び替えモード</button><button type="button" id="orderSave" class="primary" disabled>💾 並び順を保存</button><button type="button" id="orderReset" class="secondary" disabled>↩ 初期順に戻す</button></div><p id="orderMessage" class="pattern-order-message" aria-live="polite">BLE接続時にスラリン本体の並び順を読み込みます。</p><div class="pattern-grid" id="patterns"></div><p class="hint">実機の画像サムネイルを表示しているよ。全部で29種類。Pattern26 は白背景の丸い寝顔サムネイルだよ。選ぶとそのパターンを固定表示するよ。☆を押すとお気に入りに登録できる！</p></section>
 <section class="panel"><h2 class="section-title">🎵 音声再生（01〜10）</h2><div class="audio-grid" id="audioButtons"></div><p class="hint">音声01〜10はmicroSD内にある /mp3/0001.mp3〜0010.mp3 を再生するピキー！</p></section>
 <section class="panel" aria-label="スラリンの声の大きさ">
 <div class="volume-head"><h2 class="section-title" style="margin:0">🔊 スラリンの声の大きさ</h2><output id="volumeValue" class="volume-value" for="volumeSlider">20 / 30</output></div>
@@ -184,6 +193,93 @@ const DEVICE_NAME='Surarin-V1';
 const SERVICE_UUID='7d3b0001-5c27-4b78-9f9a-2d2c7be3a001';
 const COMMAND_UUID='7d3b0002-5c27-4b78-9f9a-2d2c7be3a001';
 const VOLUME_UUID='7d3b0003-5c27-4b78-9f9a-2d2c7be3a001';
+const ORDER_FIRST_UUID='7d3b000b-5c27-4b78-9f9a-2d2c7be3a001';
+const ORDER_SECOND_UUID='7d3b000c-5c27-4b78-9f9a-2d2c7be3a001';
+const ORIGINAL_PATTERN_ORDER=Array.from({length:29},(_,i)=>i);
+let currentPatternOrder=[...ORIGINAL_PATTERN_ORDER];
+let confirmedPatternOrder=[...ORIGINAL_PATTERN_ORDER];
+let orderEditing=false;
+let orderWriteInProgress=false;
+let patternOrderSupported=false;
+const decodePatternOrder=s=>{
+ if(!/^[0-9A-S]{29}$/.test(s))throw new Error('不正な並び順データ');
+ const arr=Array.from(s,c=>parseInt(c,36));
+ if(new Set(arr).size!==29||arr.some(v=>v<0||v>28))throw new Error('重複または欠落したパターン');
+ return arr;
+};
+const encodePatternOrder=arr=>arr.map(x=>x.toString(36).toUpperCase()).join('');
+function orderInfo(message){$('orderMessage').textContent=message;}
+function renderPatternOrder(){
+ const root=$('patterns');
+ for(const id of currentPatternOrder){
+  const cell=patternButtons[id].parentElement;
+  root.appendChild(cell);
+ }
+ root.classList.toggle('order-editing',orderEditing);
+ $('orderEdit').textContent=orderEditing?'✓ 並び替えを終了':'↕ 並び替えモード';
+ $('orderSave').disabled=!connected||writing||orderWriteInProgress||!patternOrderSupported||!orderEditing;
+ $('orderReset').disabled=!connected||writing||orderWriteInProgress||!patternOrderSupported;
+}
+async function syncPatternOrder(service){
+ patternOrderSupported=false;
+ try{
+  // Split into two small BLE reads for default MTU compatibility.
+  const first=await service.getCharacteristic(ORDER_FIRST_UUID);
+  const second=await service.getCharacteristic(ORDER_SECOND_UUID);
+  const a=new TextDecoder().decode(await first.readValue());
+  const b=new TextDecoder().decode(await second.readValue());
+  const arr=decodePatternOrder(a+b);
+  currentPatternOrder=arr;
+  confirmedPatternOrder=[...arr];
+  patternOrderSupported=true;
+  renderPatternOrder();
+  orderInfo('スラリン本体に保存された並び順を取得しました。');
+ }catch(e){
+  orderInfo('並び順を取得できません。Ver94.6.45以降の本体が必要です。');
+  log('並び順の同期エラー: '+(e.message||e));
+ }
+ renderPatternOrder();
+}
+async function writePatternOrder(){
+ if(!connected||!patternOrderSupported||writing||orderWriteInProgress)return;
+ orderWriteInProgress=true;renderPatternOrder();
+ try{
+  const encoded=encodePatternOrder(currentPatternOrder);
+  const a='OR0'+encoded.slice(0,15);
+  const b='OR1'+encoded.slice(15);
+  if(!(await sendCommand(a)))throw new Error('前半の送信に失敗');
+  if(!(await sendCommand(b)))throw new Error('後半の送信に失敗');
+  // Firmware processes writes in its main loop. Confirm persisted result via GATT read.
+  let confirmed=false;
+  for(let attempt=0;attempt<12;attempt++){
+   await new Promise(resolve=>setTimeout(resolve,180));
+   const service=await device.gatt.getPrimaryService(SERVICE_UUID);
+   const first=await service.getCharacteristic(ORDER_FIRST_UUID);
+   const second=await service.getCharacteristic(ORDER_SECOND_UUID);
+   const v1=new TextDecoder().decode(await first.readValue());
+   const v2=new TextDecoder().decode(await second.readValue());
+   if(v1+v2===encoded){confirmed=true;break;}
+  }
+  if(!confirmed)throw new Error('本体への保存完了を確認できませんでした');
+  confirmedPatternOrder=[...currentPatternOrder];
+  orderInfo('✓ スラリン本体に保存しました。別のスマホでも接続時に同期されます。');
+ }catch(err){orderInfo('保存できませんでした: '+(err.message||err));}
+ finally{orderWriteInProgress=false;renderPatternOrder();}
+}
+function switchOrderEditing(){
+ orderEditing=!orderEditing;
+ if(orderEditing)orderInfo('パターンを長押しして、そのまま移動先へドラッグしてね。');
+ else orderInfo('並び替えを終了しました。保存前の変更は本体に反映されていません。');
+ renderPatternOrder();
+}
+function resetPatternOrder(){
+ if(!connected||!patternOrderSupported||orderWriteInProgress)return;
+ currentPatternOrder=[...ORIGINAL_PATTERN_ORDER];
+ orderEditing=true;
+ renderPatternOrder();
+ orderInfo('初期順に戻しました。「並び順を保存」で本体にも保存できます。');
+}
+
 const $=id=>document.getElementById(id);
 let device=null,characteristic=null,connected=false,connecting=false,writing=false,selectedMode=null;
 let volumeCharacteristic=null;
@@ -202,10 +298,71 @@ for(let i=0;i<=28;i++){
  const button=document.createElement('button');
  button.className='pattern';const thumb=document.createElement('img');thumb.src=PATTERN_THUMBNAILS[i];thumb.alt='';thumb.loading='lazy';const label=document.createElement('span');label.textContent=String(i).padStart(2,'0');button.append(thumb,label);button.disabled=true;
  button.setAttribute('aria-label','パターン'+String(i).padStart(2,'0')+(i===22?' ハロウィンスライム':i===25?' ウィンク':i===26?' 寝顔':i===27?' 電球 光線なし':i===28?' 電球 光線あり':''));
- button.addEventListener('click',()=>sendCommand(code));
+ button.addEventListener('click',()=>{if(!orderEditing&&!orderWriteInProgress)sendCommand(code);});
  const cell=document.createElement('div');cell.className='pattern-cell';const star=document.createElement('button');star.className='star';star.dataset.star=String(i);star.addEventListener('click',()=>toggleFavorite(i));cell.append(button,star);$('patterns').appendChild(cell);patternButtons.push(button);
 }
 updateStars();renderFavorites();
+// Ver14.14: Pointer-driven long press drag sorting; works on mobile Safari/Bluefy.
+let orderDrag=null;
+let suppressPatternClickUntil=0;
+function initOrderDrag(){
+ const root=$('patterns');
+ root.addEventListener('contextmenu',e=>{if(orderEditing)e.preventDefault();});
+ root.addEventListener('pointerdown',e=>{
+  if(!orderEditing||!connected||orderWriteInProgress)return;
+  const cell=e.target.closest('.pattern-cell');
+  if(!cell||!root.contains(cell))return;
+  if(e.pointerType==='mouse'&&e.button!==0)return;
+  const id=patternButtons.findIndex(b=>b.parentElement===cell);
+  if(id<0)return;
+  orderDrag={id,cell,pointerId:e.pointerId,fromX:e.clientX,fromY:e.clientY,active:false,timer:null};
+  const d=orderDrag;
+  d.timer=setTimeout(()=>{
+   if(orderDrag!==d)return;
+   d.active=true;
+   cell.classList.add('order-dragging');
+   try{cell.setPointerCapture(e.pointerId);}catch(_e){}
+   orderInfo('ドラッグして並び順を変更しています。');
+  },e.pointerType==='mouse'?100:300);
+ });
+ root.addEventListener('pointermove',e=>{
+  const d=orderDrag;
+  if(!d||e.pointerId!==d.pointerId)return;
+  if(!d.active){if(Math.hypot(e.clientX-d.fromX,e.clientY-d.fromY)>12){clearTimeout(d.timer);orderDrag=null;}return;}
+  e.preventDefault();
+  const node=document.elementFromPoint(e.clientX,e.clientY);
+  const target=node&&node.closest('.pattern-cell');
+  if(!target||!root.contains(target)||target===d.cell)return;
+  const destination=patternButtons.findIndex(b=>b.parentElement===target);
+  const from=currentPatternOrder.indexOf(d.id);
+  const to=currentPatternOrder.indexOf(destination);
+  if(from<0||to<0||from===to)return;
+  currentPatternOrder.splice(from,1);
+  currentPatternOrder.splice(to,0,d.id);
+  renderPatternOrder();
+ });
+ const finish=e=>{
+  const d=orderDrag;
+  if(!d||e.pointerId!==d.pointerId)return;
+  clearTimeout(d.timer);
+  if(d.active){
+   suppressPatternClickUntil=Date.now()+500;
+   d.cell.classList.remove('order-dragging');
+   orderInfo('順番を変更しました。「並び順を保存」でスラリン本体に記録できます。');
+  }
+  orderDrag=null;
+ };
+ root.addEventListener('pointerup',finish);
+ root.addEventListener('pointercancel',finish);
+ root.addEventListener('click',e=>{
+  if(orderEditing||Date.now()<suppressPatternClickUntil){e.preventDefault();e.stopPropagation();}
+ },true);
+}
+initOrderDrag();
+$('orderEdit').addEventListener('click',switchOrderEditing);
+$('orderSave').addEventListener('click',writePatternOrder);
+$('orderReset').addEventListener('click',resetPatternOrder);
+renderPatternOrder();
 const AUDIO_NAMES=['ピキー','ピッキー','ピキピキ','ピッキ','心配しないで','キラーン','ピロン','ボーン！ボッポ','ポッポポッポ','アラーム'];
 const audioButtons=[];
 for(let i=1;i<=10;i++){
@@ -228,7 +385,7 @@ function updateControls(){
  for(const b of patternButtons)b.disabled=!connected||writing;
  for(const b of audioButtons)b.disabled=!connected||writing;
  $('volumeSlider').disabled=!connected;
- $('gaze').disabled=!connected||writing;$('random').disabled=!connected||writing;renderFavorites();
+ $('gaze').disabled=!connected||writing;$('random').disabled=!connected||writing;renderFavorites();renderPatternOrder();
 }
 function showSelection(command){
  selectedMode=command;
@@ -238,7 +395,8 @@ function showSelection(command){
 }
 function clearRetry(){if(reconnectTimer){clearTimeout(reconnectTimer);reconnectTimer=null;}}
 function onDisconnected(){
- connected=false;connecting=false;writing=false;characteristic=null;volumeCharacteristic=null;showSelection(null);
+ connected=false;connecting=false;writing=false;characteristic=null;volumeCharacteristic=null;patternOrderSupported=false;showSelection(null);
+ orderInfo('BLE未接続です。並び順の保存にはスラリン本体との接続が必要です。');renderPatternOrder();
  if(volumeSendTimer!==null){clearTimeout(volumeSendTimer);volumeSendTimer=null;}
  pendingVolumeCommand=null;
  status('','未接続 · BLE接続してください');log('BLE接続が切断されました。');updateControls();
@@ -276,6 +434,7 @@ async function setupConnection(target){
  if(volumeSendTimer!==null){clearTimeout(volumeSendTimer);volumeSendTimer=null;}
  pendingVolumeCommand=null; // Never overwrite ESP32 state with an old unsent slider value.
  await syncVolumeFromEsp32(service);
+ await syncPatternOrder(service);
  connected=true;reconnectAttempts=0;reconnectInProgress=false;
  status('connected','接続中 · '+(target.name||DEVICE_NAME));log('接続成功！パターンやモードを選択できます。');
 }
