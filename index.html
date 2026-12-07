@@ -71,7 +71,7 @@
 </head>
 <body>
 <main class="wrap">
-<header><h1>キョロキョロスラリン</h1><p>iPhone BLE リモコン Ver14.14</p></header>
+<header><h1>キョロキョロスラリン</h1><p>iPhoneリモコン Ver14.14</p></header>
 <section class="panel">
 <div class="hero">
 <svg class="slime" viewBox="0 0 120 110" role="img" aria-label="青いスライムのイラスト"><defs><linearGradient id="s" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#8ce6ff"/><stop offset="1" stop-color="#168fd8"/></linearGradient></defs><path d="M61 5C50 25 41 32 27 45 13 58 7 69 12 83c7 20 29 23 49 23s42-4 49-23c5-14-2-27-17-40C80 32 70 23 61 5Z" fill="url(#s)" stroke="#178cc9" stroke-width="3"/><g class="slime-blink"><ellipse cx="43" cy="64" rx="12" ry="16" fill="white"/><ellipse cx="79" cy="64" rx="12" ry="16" fill="white"/><g class="pupil-group"><ellipse cx="46" cy="66" rx="6" ry="10" fill="#193d65"/><ellipse cx="82" cy="66" rx="6" ry="10" fill="#193d65"/></g></g><path d="M48 87q13 12 26 0" fill="none" stroke="#17476a" stroke-width="4" stroke-linecap="round"/><ellipse cx="32" cy="82" rx="8" ry="4" fill="#ffb5d0" opacity=".6"/><ellipse cx="91" cy="82" rx="8" ry="4" fill="#ffb5d0" opacity=".6"/></svg>
@@ -82,7 +82,7 @@
 
 
 <div class="status" id="status" role="status" aria-live="polite"><span class="dot"></span><span id="statusText">未接続 · 接続ボタンを押してください</span></div>
-<div class="buttons"><button id="connect" class="primary">ᛒ BLE接続</button><button id="disconnect" class="secondary" disabled>切断</button></div><label class="switchline"><input type="checkbox" id="autoReconnect" checked>切断時に自動再接続を試してみるよ（画面を開いている間）</label>
+<div class="buttons"><button id="connect" class="primary">ᛒ スラリンと接続</button><button id="disconnect" class="secondary" disabled>切断</button></div><label class="switchline"><input type="checkbox" id="autoReconnect" checked>切断時に自動再接続を試してみるよ（画面を開いている間）</label>
 <div id="warning" class="warning" hidden></div>
 </section>
 <nav class="main-tabs" role="tablist" aria-label="操作カテゴリー"><button id="mainOld" class="main-tab active" type="button" role="tab" aria-selected="true">👀 スラリンの操作</button><button id="mainClock" class="main-tab" type="button" role="tab" aria-selected="false">⏰ 時計機能</button></nav>
@@ -100,7 +100,7 @@
 </section>
 <section class="panel" id="lightPanel" aria-label="スラリンの明るさ設定">
 <h2 class="section-title">🌙 明るさセンサー・スリープ設定</h2>
-<p class="hint">本体CdSセンサーの現在値を測って、寝る／起きる明るさを設定するよ。値が大きいほど明るいよ。</p>
+<p class="hint">スラリンの明るさセンサーの現在値を測って、寝る／起きる明るさを設定するよ。値が大きいほど明るいよ。</p>
 <div class="light-measure"><div>現在の明るさ（平滑化値）</div><strong id="lightLive">--</strong><small> / 4095　生の値：<span id="lightRaw">--</span></small></div>
 <div class="light-bar"><div id="lightBarFill"></div></div>
 <div class="clock-btn-grid" style="margin-top:12px"><button class="secondary clock-button" id="lightMeasure" type="button">🔄 今の明るさを測定</button><button class="secondary clock-button" id="lightRefresh" type="button">📥 保存設定を再取得</button></div>
