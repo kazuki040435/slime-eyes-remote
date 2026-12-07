@@ -380,7 +380,7 @@ for(let i=1;i<=10;i++){
 function log(message){$('log').textContent=new Date().toLocaleTimeString('ja-JP')+'  '+message;}
 function status(kind,message){$('status').className='status '+kind;$('statusText').textContent=message;}
 function updateControls(){
- $('connect').disabled=connecting||connected;$('connect').textContent=device&&!connected?'↻ 再接続':'ᛒ BLE接続';
+ $('connect').disabled=connecting||connected;$('connect').textContent=device&&!connected?'↻ 再接続':'ᛒ スラリンに接続';
  $('disconnect').disabled=!connected;
  for(const b of patternButtons)b.disabled=!connected||writing;
  for(const b of audioButtons)b.disabled=!connected||writing;
